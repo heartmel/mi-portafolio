@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema CRUD - Gestión de Productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema CRUD de Gestión de Productos</h1>
+        <p>Operaciones completas para Base de Datos con patrón MVC</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Volver al Portafolio</a></li>
+            <li><a href="proyecto1.html">Proyecto Eco Store</a></li>
+            <li><a href="proyecto2.html">Sistema de Biblioteca</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <article>
+            <h2>Descripción del Proyecto</h2>
+            <p>Sistema completo de gestión de productos que implementa las cuatro operaciones fundamentales de gestión de datos (CRUD: Create, Read, Update, Delete) utilizando Flask como framework web y SQLite como base de datos, siguiendo el patrón Modelo-Vista-Controlador (MVC).</p>
+            
+            <h3>Operaciones CRUD Implementadas</h3>
+            <ul>
+                <li><strong>CREATE (Crear):</strong> Agregar nuevos productos al catálogo con validación de datos</li>
+                <li><strong>READ (Leer):</strong> Consultar y mostrar lista completa de productos</li>
+                <li><strong>UPDATE (Actualizar):</strong> Modificar información existente de productos</li>
+                <li><strong>DELETE (Eliminar):</strong> Remover productos del catálogo con confirmación</li>
+            </ul>
+            
+            <h3>Arquitectura del Sistema</h3>
+            <ul>
+                <li><strong>Modelo:</strong> Clase Producto con SQLAlchemy (patrón Active Record)</li>
+                <li><strong>Vista:</strong> Templates HTML con formularios para cada operación</li>
+                <li><strong>Controlador:</strong> Funciones Flask que coordinan modelo y vista</li>
+            </ul>
+
+            <h3>Estructura de Base de Datos</h3>
+            <ul>
+                <li><strong>Tabla producto:</strong> id (PRIMARY KEY), nombre, precio, stock</li>
+                <li><strong>Validaciones:</strong> Campos requeridos, tipos de datos apropiados</li>
+                <li><strong>Gestión:</strong> Transacciones con db.session para consistencia</li>
+            </ul>
+
+            <h3>Funcionalidades Avanzadas</h3>
+            <ul>
+                <li>Validación de entrada con manejo de errores</li>
+                <li>Mensajes flash para retroalimentación al usuario</li>
+                <li>Patrón Post-Redirect-Get para evitar reenvíos</li>
+                <li>Confirmación JavaScript para operaciones destructivas</li>
+                <li>Manejo de excepciones de base de datos</li>
+                <li>Creación automática de tablas al iniciar aplicación</li>
+            </ul>
+
+            <h3>Interfaz de Usuario</h3>
+            <ul>
+                <li>Lista responsiva de productos con acciones CRUD</li>
+                <li>Formularios intuitivos para agregar y editar</li>
+                <li>Confirmaciones para operaciones de eliminación</li>
+                <li>Navegación fluida entre operaciones</li>
+                <li>Estilos CSS profesionales y responsive</li>
+            </ul>
+
+            <h3>Tecnologías utilizadas</h3>
+            <ul>
+                <li>Python 3.x con Flask framework</li>
+                <li>SQLAlchemy ORM para abstracción de base de datos</li>
+                <li>SQLite como motor de base de datos</li>
+                <li>HTML5 con templates Jinja2</li>
+                <li>CSS3 para diseño responsivo</li>
+                <li>JavaScript para confirmaciones e interactividad</li>
+            </ul>
+        </article>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Meliza Guadalupe Acevedo Puga. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
